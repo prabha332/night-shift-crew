@@ -1,0 +1,11 @@
+{
+  "step": "done",
+  "data": {
+    "issues": [
+      {
+        "key": "fake-1",
+        "message": "Fake issue"
+      }
+    ]
+  }
+}
