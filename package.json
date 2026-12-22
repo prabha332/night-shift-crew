@@ -14,6 +14,7 @@
   "dependencies": {
     "@future-agi/omega-core": "^1.8.3",
     "@future-agi/omega-memory": "^1.8.3",
-    "@future-agi/omega-sdk": "^1.8.3"
+    "@future-agi/omega-sdk": "^1.8.3",
+    "dotenv": "^18.0.10"
   }
 }
