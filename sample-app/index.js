@@ -19,7 +19,7 @@ async function run() {
     console.log("Starting app");
     // Missing await
     await fs.promises.writeFile('test.txt', 'hello');
-    
+
     try {
         throw new Error('oops');
     } catch (e) {
@@ -30,5 +30,5 @@ async function run() {
 const dup1 = "API_KEY_12345";
 const dup2 = "API_KEY_12345";
 
-run();
+run().catch(console.error);
 complexFunction(1, 2, 3, 4);
