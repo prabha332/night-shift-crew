@@ -84,7 +84,7 @@ const reporterTool = tool({
 function getStepDelay() {
   const index = process.argv.indexOf('--step-delay');
   if (index !== -1 && process.argv[index + 1]) {
-    return parseInt(process.argv[index + 1], 10);
+    return Number.parseInt(process.argv[index + 1], 10);
   }
   return 0;
 }

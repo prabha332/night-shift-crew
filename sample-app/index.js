@@ -18,7 +18,7 @@ const unusedVar = "I am not used";
 async function run() {
     console.log("Starting app");
     // Missing await
-    fs.promises.writeFile('test.txt', 'hello');
+    await fs.promises.writeFile('test.txt', 'hello');
     
     try {
         throw new Error('oops');
